@@ -158,7 +158,7 @@ ops_workflow_automation/
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/Advait-sankar/Ops_workflow_automation.git
+git clone https://github.com/Saurya29/Ops_Workflow_Automation
 cd Ops_workflow_automation
 ```
 ### ▶️ Start the Platform
